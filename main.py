@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
 """Session Expired entry program for make.fun.
 
-Version 2, youth: the notice is shortened to its cruelest
-form - the session expired three minutes ago, and so did
-your youth. The setup borrows the real notice's timing
-language, then the punchline lands on the final clause
-before the flat instruction to log in again. Economy is the
-point: no padding, the sting is the wasted afternoon itself,
-measured in minutes.
+Version 3, take a number: the expired session is reframed
+as a bureaucratic queue - take a number, prove you are you,
+re-enter everything - and the punchline is that the number
+is 47 while you are the only one here. The concrete queue
+detail carries the sting: the wait is pointless and the
+re-entry is total, and the queue is imaginary.
 """
 
 LINE = (
-    "Your session expired 3 minutes ago. So did your youth. "
-    "Log in again."
+    "Session expired. Take a number, prove you are you, and "
+    "re-enter everything. The number is 47. You are the only "
+    "one here."
 )
 
 
