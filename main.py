@@ -1,18 +1,17 @@
 #!/usr/bin/env python3
 """Session Expired entry program for make.fun.
 
-Version 3, take a number: the expired session is reframed
-as a bureaucratic queue - take a number, prove you are you,
-re-enter everything - and the punchline is that the number
-is 47 while you are the only one here. The concrete queue
-detail carries the sting: the wait is pointless and the
-re-entry is total, and the queue is imaginary.
+Version 1, obituary: the session's death is announced like
+a death notice - died at 14:32, survived by your unsaved
+changes - and logging in becomes attending the funeral. The
+setup borrows obituary form, the sting is the unsaved work
+every reader has lost to a login screen, and the punchline
+lands on the final word, where the form turns cruel.
 """
 
 LINE = (
-    "Session expired. Take a number, prove you are you, and "
-    "re-enter everything. The number is 47. You are the only "
-    "one here."
+    "Your session died at 14:32, survived by your unsaved "
+    "changes. Log in to attend the funeral."
 )
 
 
